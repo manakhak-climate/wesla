@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1769d2">
+  <title>وصلة | مجتمع يساعد بعضه</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">و</span><span>وصلة</span></a>
+  <nav>
+    <a href="#needs">احتياجات المجتمع</a><a href="#help">ساهم معنا</a><a href="#initiatives">المبادرات</a><a href="#impact">أثرنا</a>
+  </nav>
+  <button class="btn btn-small" id="loginBtn">دخول / حساب جديد</button>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">مجتمع واحد.. أثر أكبر</span>
+      <h1>كل مساعدة صغيرة<br><em>تصنع فرقًا كبيرًا.</em></h1>
+      <p>وصلة تجمع الأشخاص أصحاب الاحتياجات مع أصحاب المهارات والمتطوعين والمبادرات المجتمعية، لتصبح المساعدة أقرب وأسهل.</p>
+      <div class="hero-actions"><a class="btn" href="#needs">اكتشف فرص المساعدة</a><a class="btn btn-ghost" href="#help">أريد أن أساهم</a></div>
+      <div class="trust-line"><span>✦</span> مساحة مجتمعية مفتوحة للجميع</div>
+    </div>
+    <div class="hero-art" aria-label="رسم توضيحي للتعاون المجتمعي">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="art-center">🤝</div><div class="bubble b1">📚 <small>تعليم</small></div>
+      <div class="bubble b2">🌱 <small>مبادرات</small></div><div class="bubble b3">💡 <small>مهارات</small></div>
+      <div class="bubble b4">❤️ <small>تطوع</small></div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div><strong id="needCount">١٢</strong><span>احتياج مجتمعي</span></div>
+    <div><strong>٦</strong><span>مجالات للمساهمة</span></div>
+    <div><strong>هدفنا</strong><span>أثر يصل للجميع</span></div>
+  </section>
+
+  <section class="section" id="needs">
+    <div class="section-heading"><div><span class="eyebrow">ابدأ من هنا</span><h2>احتياجات تحتاج إلى وصلة</h2><p>تعرّف على نماذج لاحتياجات مجتمعية، واختر المجال الذي تستطيع المساعدة فيه.</p></div><button class="btn" id="addNeedBtn">＋ أضف احتياجًا</button></div>
+    <div class="filters" id="filters">
+      <button class="filter active" data-filter="الكل">الكل</button><button class="filter" data-filter="تعليم">تعليم</button><button class="filter" data-filter="تقنية">تقنية</button><button class="filter" data-filter="صحة">صحة</button><button class="filter" data-filter="بيئة">بيئة</button><button class="filter" data-filter="مجتمع">مجتمع</button>
+    </div>
+    <div class="cards" id="needCards">
+      <article class="need-card"><span class="tag">تعليم</span><div class="card-icon">📚</div><h3>مساعدة طلاب في المذاكرة</h3><p>نحتاج متطوعين لمراجعة أساسيات الرياضيات واللغة العربية مع الطلاب.</p><div class="card-foot"><span>📍 مبادرة مجتمعية</span><button class="text-btn join-btn">ساهم الآن ←</button></div></article>
+      <article class="need-card"><span class="tag">تقنية</span><div class="card-icon">💻</div><h3>تعليم أساسيات الكمبيوتر</h3><p>مساعدة المبتدئين على استخدام الحاسوب والإنترنت بأمان.</p><div class="card-foot"><span>🌐 عن بُعد</span><button class="text-btn join-btn">ساهم الآن ←</button></div></article>
+      <article class="need-card"><span class="tag">بيئة</span><div class="card-icon">🌳</div><h3>تنظيف وتشجير مساحة عامة</h3><p>فريق مجتمعي ينظم نشاطًا لتحسين مساحة خضراء في الحي.</p><div class="card-foot"><span>📍 نشاط محلي</span><button class="text-btn join-btn">ساهم الآن ←</button></div></article>
+    </div>
+  </section>
+
+  <section class="join-banner" id="help"><div><span class="eyebrow light">كن جزءًا من التغيير</span><h2>عندك مهارة؟ شاركها.</h2><p>ساعة من وقتك أو خبرة تعرفها قد تكون بداية تغيير حقيقي لشخص آخر.</p></div><button class="btn btn-white" id="volunteerBtn">سجّل رغبتك في التطوع</button></section>
+
+  <section class="section" id="initiatives">
+    <div class="section-heading"><div><span class="eyebrow">أفكار تتحول إلى فعل</span><h2>مبادرات مجتمعية</h2><p>مساحات للتعاون حول أهداف مشتركة.</p></div></div>
+    <div class="initiative-grid">
+      <div class="initiative"><div class="initiative-icon blue">📖</div><h3>ساعة معرفة</h3><p>جلسات تعليم ومشاركة معرفة بين أفراد المجتمع.</p><span>تعليم • معرفة</span></div>
+      <div class="initiative"><div class="initiative-icon peach">🌿</div><h3>حيّنا أجمل</h3><p>أنشطة بسيطة لتحسين البيئة والمساحات العامة.</p><span>بيئة • مشاركة</span></div>
+      <div class="initiative"><div class="initiative-icon lilac">🧩</div><h3>مهارتك لغيرك</h3><p>تبادل الخبرات والمهارات بطريقة عملية وآمنة.</p><span>مهارات • تطوع</span></div>
+    </div>
+  </section>
+
+  <section class="assistant-section">
+    <div class="assistant-icon">✦</div><div><span class="eyebrow">مساعد وصلة الإرشادي</span><h2>مش عارف تبدأ منين؟</h2><p>اختر ما يناسبك وسنقترح عليك طريقة للمشاركة.</p></div>
+    <div class="assistant-controls"><select id="interest"><option value="">اختر مجالًا يهمك</option><option>تعليم</option><option>تقنية</option><option>بيئة</option><option>مجتمع</option></select><button class="btn" id="suggestBtn">اقترح عليّ</button><p id="suggestion" class="suggestion"></p></div>
+  </section>
+
+  <section class="section impact" id="impact"><span class="eyebrow">الأثر يبدأ بخطوة</span><h2>مجتمع أقوى.. لما نوصل بعض</h2><p>وصلة نموذج أولي لفكرة أكبر: عالم يجد فيه كل شخص طريقًا واضحًا ليطلب المساعدة أو يقدمها.</p><div class="impact-pills"><span>سهولة الوصول</span><span>تعاون مجتمعي</span><span>مهارات مشتركة</span><span>أثر مستدام</span></div></section>
+</main>
+
+<footer><a class="brand" href="#home"><span class="brand-mark">و</span><span>وصلة</span></a><p>منصة مجتمعية تجريبية لربط الاحتياجات بالقدرات.</p><span>© 2026 وصلة WESLA</span></footer>
+
+<dialog id="modal"><form method="dialog" class="modal-box"><button class="close" aria-label="إغلاق">×</button><span class="eyebrow" id="modalEyebrow">شارك في وصلة</span><h2 id="modalTitle">خلّينا نوصلك بالخير</h2><p id="modalText">هذه نسخة تجريبية؛ لا ترسل بيانات شخصية أو معلومات حساسة.</p><label id="nameLabel">الاسم الأول<input id="personName" type="text" placeholder="اكتب اسمك الأول فقط"></label><label id="detailLabel">كيف تحب تساهم؟<textarea id="personDetail" rows="3" placeholder="اكتب المجال أو المهارة التي تستطيع تقديمها"></textarea></label><button class="btn full" id="saveBtn" value="default">إرسال تجريبي</button><p class="form-note" id="formNote"></p></form></dialog>
+<script src="app.js"></script>
+</body></html>
